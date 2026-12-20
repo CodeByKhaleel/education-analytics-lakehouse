@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-20",
   "layers": {
     "bronze": "implemented",
     "silver": "in_progress",
@@ -22,7 +22,7 @@
       "layer": "bronze",
       "id": "ingestion-metadata",
       "label": "Ingestion metadata columns: ingestion_timestamp, source_file, ingestion_date",
-      "status": "planned"
+      "status": "implemented"
     },
     {
       "layer": "bronze",
